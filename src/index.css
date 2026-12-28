@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-slate-canvas: #32363c;
+  --color-slate-deep: #2a2e33;
+  --color-slate-surface: #393e45;
+  --color-slate-elevated: #40464e;
+  --color-ink-primary: #eef0f3;
+  --color-ink-secondary: #c4cbd4;
+  --color-ink-muted: #a6afbc;
+  --color-signal-red: #d9382c;
+  --color-signal-red-hover: #bf2e23;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-slate-canvas);
+    color: var(--color-ink-primary);
+    font-family: var(--font-sans);
+    scroll-padding-top: 5rem;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 34s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee {
+    animation: none;
+  }
+}

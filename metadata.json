@@ -1,0 +1,6 @@
+{
+  "name": "Dave Bautista — Short-Form Video Editor",
+  "description": "Short-form video editing portfolio by Dave Bautista for Instagram Reels, TikTok, and YouTube Shorts — featuring interactive 9:16 cut previews, editing workflow breakdown, and 1-minute intro video hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
